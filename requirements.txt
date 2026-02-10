@@ -1,0 +1,6 @@
+shazamio
+moviepy
+requests
+flask
+flask-cors
+gunicorn
