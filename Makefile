@@ -12,5 +12,11 @@ build:
 		-t $(REGISTRY):$(VERSION) \
 		-t $(REGISTRY):latest .
 
+up:
+	docker compose -f compose.yaml up -d
+
+down:
+	docker compose -f compose.yaml down
+
 push:
 	docker push $(REGISTRY):$(VERSION)
